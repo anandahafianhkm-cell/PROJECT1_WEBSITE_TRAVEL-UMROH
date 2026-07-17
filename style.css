@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    margin: 0px;
+    height: 200vh;
+}
+
+/*  */
+.navbar {
+    width: 100%;
+    height: auto;
+    border: 2px solid black;
+    display: flex;
+    justify-content: space-between;
+    background-color: #E8EFE9;
+}
+
+.navbar .navbar-logo {
+
+    margin: 10px;
+    height: 100px;
+}
+
+.navbar .navbar-link {
+    width: 50%;
+    display: flex;
+    margin: 20px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+.navbar .navbar-link a {
+    text-decoration: none;
+    color: #2c4a3e;
+    font-weight: bold;
+}
+
+/*  */
+
+/*  */
+.hero {}
+
+.hero .hero-content {
+    border-bottom: 2px solid black;
+    height: 180px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #2c4a3e;
+    gap: 10px;
+}
+
+.hero-filter {
+    border: 1px solid black;
+    padding-right: 80px;
+    padding-left: 80px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo-kemenag {
+    height: 300px;
+    width: 300px;
+}
