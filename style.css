@@ -13,28 +13,28 @@
 .navbar {
     width: 100%;
     height: auto;
-    border: 2px solid black;
+    border-bottom: 2px solid black;
     display: flex;
     justify-content: space-between;
     background-color: #E8EFE9;
 }
 
-.navbar .navbar-logo {
-
+.navbar-logo {
     margin: 10px;
     height: 100px;
 }
 
-.navbar .navbar-link {
+.navbar-link {
     width: 50%;
     display: flex;
     margin: 20px;
     justify-content: space-between;
     align-items: center;
     padding: 10px;
+    list-style: none;
 }
 
-.navbar .navbar-link a {
+.navbar-link a {
     text-decoration: none;
     color: #2c4a3e;
     font-weight: bold;
@@ -45,8 +45,7 @@
 /*  */
 .hero {}
 
-.hero .hero-content {
-    border-bottom: 2px solid black;
+.hero-content {
     height: 180px;
     text-align: center;
     display: flex;
@@ -57,7 +56,6 @@
 }
 
 .hero-filter {
-    border: 1px solid black;
     padding-right: 80px;
     padding-left: 80px;
     padding-top: 20px;
@@ -66,7 +64,40 @@
     justify-content: space-between;
 }
 
+.trust {
+    margin-top: 10px;
+    text-align: center;
+}
+
+.hero-image {
+    display: flex;
+    ;
+    justify-content: space-between;
+    padding-right: 70px;
+    padding-left: 70px;
+    padding-top: 10px;
+}
+
 .logo-kemenag {
     height: 300px;
     width: 300px;
+}
+
+.logo-amphuri {
+    height: 300px;
+    width: 300px;
+    object-fit: contain;
+}
+
+.logo-garuda-indonesia {
+    height: 300px;
+    width: 300px;
+    object-fit: contain
+}
+
+.logo-bank {
+    height: 300px;
+    width: 300px;
+    object-fit: contain;
+
 }
