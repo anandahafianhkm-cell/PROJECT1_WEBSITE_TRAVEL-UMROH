@@ -6,7 +6,7 @@
 
 .container {
     margin: 0px;
-    height: 200vh;
+    height: 300vh;
 }
 
 /*  */
@@ -101,3 +101,41 @@
     object-fit: contain;
 
 }
+
+.hero-package {
+    
+}
+
+.hero-package h1 {
+    text-align: center;
+}
+.hero-grid-package {
+    display: flex;
+    gap: 20px;
+    border: 1px solid black;
+    justify-content: space-between;
+    margin-top: 10px;
+    padding: 30px;
+}
+
+.foto-kabah {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.hero-certainly {
+
+}
+
+.hero-certainly h1 {
+    text-align: center;
+}
+
+.hero-certainly ul {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    list-style-type: none;
+}
+
