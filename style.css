@@ -22,9 +22,8 @@
     background-color: #FFFFFF;
 }
 
-.navbar-logo {
-    margin: 10px;
-    height: 100px;
+.navbar img {
+    width: 160px;
 }
 
 .navbar-link {
@@ -36,7 +35,6 @@
     align-items: center;
     padding: 10px;
     list-style: none;
-    border: 1px solid black;
     background-color: #F0F2FF;
     border-radius: 12px;
 }
@@ -53,9 +51,10 @@
 .hero {}
 
 .hero-content {
-    background-image: url('Asset-Image/Ka\'bah.jpg');
-
-    background-repeat: no-repeat;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(25, 35, 55, 0.65)), url('Asset-Image/Kabah-Image.png');
+    background-position: center;
+    background-size: cover;
+    min-height: 500px;
     text-align: center;
     display: flex;
     flex-direction: column;
@@ -64,90 +63,60 @@
     gap: 10px;
 }
 
-.hero-filter {
-    padding-right: 80px;
-    padding-left: 80px;
-    padding-top: 20px;
-    padding-bottom: 20px;
-    display: flex;
-    justify-content: space-between;
+.hero-content h1 {
+    color: #ffffff;
+    font-size: 60px;
+    font-weight: bold;
+    font-family: 'Playfair Display', Georgia, serif;
 }
 
-.legal-trust h1 {
-    margin-top: 10px;
-    text-align: center;
-}
-
-.legal-trust-image {
-    display: flex;
-    justify-content: space-between;
-    padding-right: 70px;
-    padding-left: 70px;
-    padding-top: 10px;
-}
-
-.logo-kemenag {
-    height: 300px;
-    width: 300px;
-}
-
-.logo-amphuri {
-    height: 300px;
-    width: 300px;
-    object-fit: contain;
-}
-
-.logo-garuda-indonesia {
-    height: 300px;
-    width: 300px;
-    object-fit: contain
-}
-
-.logo-bank {
-    height: 300px;
-    width: 300px;
-    object-fit: contain;
-<<<<<<< HEAD
-
-}
-
-.hero-package {
-    
-}
-
-.hero-package h1 {
-    text-align: center;
-}
-.hero-grid-package {
-    display: flex;
-    gap: 20px;
+.hero-content p {
+    color: #ffffff;
     border: 1px solid black;
-    justify-content: space-between;
-    margin-top: 10px;
-    padding: 30px;
-}
-
-.foto-kabah {
-    width: 300px;
-    height: 300px;
-    object-fit: cover;
-}
-
-.hero-certainly {
-
-}
-
-.hero-certainly h1 {
+    width: 700px;
     text-align: center;
+    margin: 0 auto;
+    font-size: 20px;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.4);
+    border-radius: 8px;
+    font-style: italic;
 }
 
-.hero-certainly ul {
+.permission-section {
+    margin: 20px;
+    gap: 10px;
     display: flex;
-    justify-content: space-between;
-    padding: 20px;
-    list-style-type: none;
+    flex-direction: column;
+    align-items: center;
 }
 
-=======
+.permission-section h1 {
+    color: #2C347B;
+    font-size: 40px;
 }
->>>>>>> 6754c2b (Revisi 24 Juli 2026)
+
+.permission-section-content {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    color: #4a5568;
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;
+}
+
+.permission-section-text {
+    margin: 5px;
+}
+
+.permission-section-license {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    padding: 5px;
+}
+
+.permission-section-box {
+    border: 1px solid black;
+    max-width: 300px;
+}
